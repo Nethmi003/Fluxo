@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <!-- The border color specified in the Fluxo documentation -->
+    <stroke
+        android:width="4dp"
+        android:color="#6750A4" />
+    <!-- The inner fill color -->
+    <solid android:color="#FFFFFF" />
+</shape>

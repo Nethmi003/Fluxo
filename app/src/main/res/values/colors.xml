@@ -1,0 +1,14 @@
+<resources>
+    <color name="primary">#6750A4</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="background">#EADDFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="outline">#CAC4D0</color>
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#49454F</color>
+    <color name="light_blue_600">#039BE5</color>
+    <color name="light_blue_A200">#40C4FF</color>
+    <color name="light_blue_900">#01579B</color>
+    <color name="light_blue_A400">#00B0FF</color>
+    <color name="black_overlay">#66000000</color>
+</resources>

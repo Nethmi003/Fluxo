@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3EDF7"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <!-- Top Bar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="#6750A4"
+        app:title="Fluxo"
+        app:titleCentered="true"
+        app:titleTextColor="#FFFFFF" />
+
+    <!-- Welcome -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:text="Welcome to Fluxo\nSmart To-do App"
+        android:textColor="#6750A4"
+        android:textSize="16sp" />
+
+    <!-- ✅ USERNAME -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        android:hint="Username"
+        app:boxStrokeColor="#6750A4">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etUsername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPersonName" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- PASSWORD -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Password"
+        app:endIconMode="password_toggle">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPassword" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- LOGIN BUTTON -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLogin"
+        android:layout_width="320dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="48dp"
+        android:text="Login"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6750A4"
+        app:cornerRadius="28dp" />
+
+    <!-- SIGN UP LINK -->
+    <TextView
+        android:layout_marginTop="48dp"
+        android:text="Don't have an account?"
+        android:textStyle="bold"
+        android:textColor="#1C1B1F"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/tvSignUp"
+        android:layout_marginTop="16dp"
+        android:text="Sign up"
+        android:textColor="#6750A4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
